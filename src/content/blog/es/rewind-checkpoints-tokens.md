@@ -93,7 +93,7 @@ En VS Code los checkpoints están activos por defecto (se controlan con `chat.ch
 2. Pasa el cursor sobre ella y selecciona **Restore Checkpoint**.
 3. Confirma.
 
-![Panel de chat de GitHub Copilot en VS Code con el cursor sobre una solicitud anterior y el botón Restore Checkpoint visible](/images/blog/rewind-checkpoints-tokens/copilot-vscode.es.png)
+![VS Code con el editor y el panel de chat de GitHub Copilot: sobre una solicitud anterior aparece el botón Restore Checkpoint](/images/blog/rewind-checkpoints-tokens/copilot-vscode.es.png)
 
 VS Code restaura los archivos y elimina del historial las solicitudes posteriores. También puedes **editar una solicitud anterior** (`chat.editRequests`): VS Code revierte los cambios de esa solicitud y de las siguientes, y envía la versión corregida al modelo.
 
