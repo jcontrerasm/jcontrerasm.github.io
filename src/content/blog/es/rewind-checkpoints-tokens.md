@@ -81,8 +81,6 @@ Para optimizar tokens, la opción que más uso es **Restore code and conversatio
 
 ![Terminal con Claude Code después del rewind: la conversación termina en el prompt anterior y el prompt problemático vuelve al cuadro de texto para editarlo](/images/blog/rewind-checkpoints-tokens/rewind-resultado.es.png)
 
-Las imágenes son una representación ilustrativa de una sesión de ejemplo; los nombres de las opciones son los de la documentación oficial.
-
 Las opciones de resumen son útiles cuando la sesión es larga y no quieres perder el hilo, pero necesitas recuperar espacio.
 
 Los checkpoints se guardan con la sesión, así que puedes hacer rewind incluso después de retomarla.

@@ -81,8 +81,6 @@ For token optimization, the option I use most is **Restore code and conversation
 
 ![Terminal with Claude Code after the rewind: the conversation ends at the earlier prompt and the problematic prompt is back in the input box for editing](/images/blog/rewind-checkpoints-tokens/rewind-resultado.en.png)
 
-These images are an illustrative representation of a sample session; the option names are the ones in the official documentation.
-
 The summarize options help when the session is long and you don't want to lose the thread, but you need to reclaim space.
 
 Checkpoints are saved with the session, so you can rewind even after resuming it.
