@@ -216,6 +216,13 @@ img {
   margin: 0 0.4rem 0.4rem 0;
 }
 
+/* Etiqueta dentro de una lista de un artículo: más compacta para no alterar el interlineado */
+li > .tag-pill {
+  margin: 0 0.15rem 0 0;
+  padding: 0.05rem 0.55rem;
+  line-height: 1.5;
+}
+
 a.tag-pill:hover {
   text-decoration: none;
   filter: brightness(0.92);

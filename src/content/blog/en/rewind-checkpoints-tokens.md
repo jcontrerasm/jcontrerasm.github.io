@@ -123,10 +123,10 @@ So the practice I recommend is simple: **commit before giving the agent a big ta
 
 This is not just a productivity trick: it is a practice that affects cost and quality, and as such it can be encouraged and measured. I see it as a four-step cycle: document, enable, measure and reinforce.
 
-1. **Document:** document it in your company's AI usage guidelines. A short section that explains how checkpoints and rewind work, and what impact they have on token usage.
-2. **Enable:** check the baseline configuration. Confirm that `chat.checkpoints.enabled` and `chat.editRequests` are on in VS Code and that client versions support rewind.
-3. **Measure:** measure tokens per delivered change, not per prompt. If the tool exposes usage telemetry, compare average tokens per PR before and after promoting rewind.
-4. **Reinforce:** promote good context habits. One session per task and summarizing long ones avoids carrying history that no longer adds value.
+1. <span class="tag-pill">DOCUMENT</span> **Document it in your company's AI usage guidelines.** A short section that explains how checkpoints and rewind work, and what impact they have on token usage.
+2. <span class="tag-pill">ENABLE</span> **Check the baseline configuration.** Confirm that `chat.checkpoints.enabled` and `chat.editRequests` are on in VS Code and that client versions support rewind.
+3. <span class="tag-pill">MEASURE</span> **Measure tokens per delivered change, not per prompt.** If the tool exposes usage telemetry, compare average tokens per PR before and after promoting rewind.
+4. <span class="tag-pill">REINFORCE</span> **Promote good context habits.** One session per task and summarizing long ones avoids carrying history that no longer adds value.
 
 ## Conclusions
 
