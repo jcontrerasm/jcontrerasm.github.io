@@ -4,7 +4,7 @@ description: "Por qué pedirle a un agente de IA que revierta sus cambios cuesta
 pubDate: 2026-12-08
 lang: es
 status: published
-tags: ["IA", "Optimización de tokens", "GitHub Copilot", "Claude Code", "DevSecOps"]
+tags: ["IA", "Optimización", "GitHub Copilot", "Claude Code", "DevSecOps"]
 ---
 
 ![Ilustración de un rewind: una línea de tiempo de checkpoints donde se vuelve del error al checkpoint anterior sin tokens, frente a un prompt de "revierte" que genera tokens nuevos](/images/blog/rewind-checkpoints-tokens/portada.png)
