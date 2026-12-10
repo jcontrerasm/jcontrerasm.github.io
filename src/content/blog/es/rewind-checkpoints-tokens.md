@@ -1,5 +1,5 @@
 ---
-title: "Rewind antes que \"revierte lo que hiciste\": checkpoints para no pagar tokens por deshacer"
+title: "Rewind: una práctica simple para reducir el costo de la IA en el desarrollo"
 description: "Por qué pedirle a un agente de IA que revierta sus cambios cuesta tokens y contexto, y cómo los checkpoints de Claude Code y GitHub Copilot permiten volver atrás sin ese gasto."
 pubDate: 2026-12-08
 lang: es
