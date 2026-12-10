@@ -11,7 +11,7 @@ tags: ["AI", "Token optimization", "GitHub Copilot", "Claude Code", "DevSecOps"]
 
 We have all done it. The agent proposes a change, applies it across five files, we run the tests and something is off. The natural move is to type in the chat: *"Undo what you did"*. The agent complies: it reads the context again, opens the files, works out what changed and writes the reverse edits.
 
-It works, but it has a cost we rarely look at: **undoing with a prompt is one more unit of work for the model, and it is billed as such**. As someone leading AI adoption in the SDLC, that kind of silent spend is exactly what ends up inflating the cost per delivered change without adding value.
+It works, but it has a cost we rarely look at: **undoing with a prompt is one more unit of work for the model, and it is billed as such**. This kind of silent spend is exactly what makes every change that reaches production more expensive, with tokens that add nothing to the result.
 
 The good news is that today's tools already ship an alternative that consumes no tokens: **rewinding to a checkpoint**. In this article I explain the difference, how to use it in Claude Code and GitHub Copilot, and which limits you need to know.
 
