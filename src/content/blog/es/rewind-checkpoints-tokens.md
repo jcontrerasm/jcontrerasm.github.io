@@ -3,7 +3,7 @@ title: "Rewind antes que \"revierte lo que hiciste\": checkpoints para no pagar 
 description: "Por qué pedirle a un agente de IA que revierta sus cambios cuesta tokens y contexto, y cómo los checkpoints de Claude Code y GitHub Copilot permiten volver atrás sin ese gasto."
 pubDate: 2026-12-08
 lang: es
-status: draft
+status: published
 tags: ["IA", "Optimización de tokens", "GitHub Copilot", "Claude Code", "DevSecOps"]
 ---
 
