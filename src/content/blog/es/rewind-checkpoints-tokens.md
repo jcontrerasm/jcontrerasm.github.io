@@ -121,12 +121,12 @@ Por eso, la práctica que recomiendo es simple: **commit antes de pedirle al age
 
 ## Cómo llevarlo a los equipos
 
-Desde el rol de arquitecto DevSecOps, esto no es solo un truco de productividad: es una práctica que impacta el costo y la calidad, y como tal se puede fomentar y medir.
+Esto no es solo un truco de productividad: es una práctica que impacta el costo y la calidad, y como tal se puede fomentar y medir. Lo veo como un ciclo de cuatro pasos: documentar, habilitar, medir y reforzar.
 
-1. **Documentarlo en las guías de uso de IA de tu empresa.** Sección corta que explique cómo funcionan los checkpoints y el rewind, y qué impacto tienen en el consumo de tokens.
-2. **Verificar la configuración base.** Confirmar que `chat.checkpoints.enabled` y `chat.editRequests` estén activos en VS Code y que las versiones de los clientes soporten rewind.
-3. **Medir tokens por cambio entregado, no por prompt.** Si la herramienta expone telemetría de consumo, comparar el promedio de tokens por PR antes y después de promover el rewind.
-4. **Complementarlo con buenos hábitos de contexto.** Una sesión por tarea y resumir las largas evita cargar historial que ya no aporta.
+1. **Documentar:** documentarlo en las guías de uso de IA de tu empresa. Sección corta que explique cómo funcionan los checkpoints y el rewind, y qué impacto tienen en el consumo de tokens.
+2. **Habilitar:** verificar la configuración base. Confirmar que `chat.checkpoints.enabled` y `chat.editRequests` estén activos en VS Code y que las versiones de los clientes soporten rewind.
+3. **Medir:** medir tokens por cambio entregado, no por prompt. Si la herramienta expone telemetría de consumo, comparar el promedio de tokens por PR antes y después de promover el rewind.
+4. **Reforzar:** promover buenos hábitos de contexto. Una sesión por tarea y resumir las largas evita cargar historial que ya no aporta.
 
 ## Conclusiones
 
