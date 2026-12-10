@@ -93,13 +93,23 @@ En VS Code los checkpoints están activos por defecto (se controlan con `chat.ch
 2. Pasa el cursor sobre ella y selecciona **Restore Checkpoint**.
 3. Confirma.
 
+![Panel de chat de GitHub Copilot en VS Code con el cursor sobre una solicitud anterior y el botón Restore Checkpoint visible](/images/blog/rewind-checkpoints-tokens/copilot-vscode.es.png)
+
 VS Code restaura los archivos y elimina del historial las solicitudes posteriores. También puedes **editar una solicitud anterior** (`chat.editRequests`): VS Code revierte los cambios de esa solicitud y de las siguientes, y envía la versión corregida al modelo.
 
 Esto es especialmente útil con [Copilot Fusion](/es/blog/copilot-fusion/): en modo agente, si el modelo económico de Cascade ya editó archivos y luego se escala a un modelo más potente, esos cambios no se revierten solos. Restaurar el checkpoint deja el código como estaba antes de la solicitud.
 
 ### GitHub Copilot CLI
 
-En Copilot CLI el atajo es el mismo que en Claude Code: `Esc` dos veces con el cuadro de texto vacío, o los comandos `/undo` o `/rewind`. Eliges el punto al que quieres volver y decides entre **Conversation only** o **Conversation + files**. Antes de restaurar archivos, muestra una vista previa por archivo. No necesita que el directorio sea un repositorio de Git.
+En Copilot CLI el atajo es el mismo que en Claude Code: `Esc` dos veces con el cuadro de texto vacío, o los comandos `/undo` o `/rewind`. El selector lista tus prompts recientes con el tiempo que pasó desde cada uno:
+
+![Terminal con GitHub Copilot CLI: las pruebas fallan, se ejecuta /rewind y el selector lista los prompts de la sesión con el prompt problemático seleccionado](/images/blog/rewind-checkpoints-tokens/copilot-cli-rewind.es.png)
+
+Eliges el punto al que quieres volver y decides entre **Conversation only** o **Conversation + files**. Antes de restaurar archivos, muestra una vista previa por archivo:
+
+![Terminal con GitHub Copilot CLI: opción Conversation + files seleccionada y lista de archivos que se van a restaurar](/images/blog/rewind-checkpoints-tokens/copilot-cli-archivos.es.png)
+
+No necesita que el directorio sea un repositorio de Git.
 
 ## Lo que el rewind no cubre
 

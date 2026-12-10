@@ -93,13 +93,23 @@ In VS Code, checkpoints are on by default (controlled by `chat.checkpoints.enabl
 2. Hover over it and select **Restore Checkpoint**.
 3. Confirm.
 
+![GitHub Copilot chat panel in VS Code with the cursor over an earlier request and the Restore Checkpoint button visible](/images/blog/rewind-checkpoints-tokens/copilot-vscode.en.png)
+
 VS Code restores the files and removes the later requests from the history. You can also **edit an earlier request** (`chat.editRequests`): VS Code reverts the changes from that request and the ones after it, and sends the corrected version to the model.
 
 This is especially useful with [Copilot Fusion](/en/blog/copilot-fusion/): in agent mode, if Cascade's cheaper model already edited files and the task then escalates to a stronger model, those changes are not reverted on their own. Restoring the checkpoint leaves the code as it was before the request.
 
 ### GitHub Copilot CLI
 
-In Copilot CLI the shortcut is the same as in Claude Code: `Esc` twice with an empty input box, or the `/undo` or `/rewind` commands. You pick the point to return to and choose **Conversation only** or **Conversation + files**. Before restoring files, it shows a per-file preview. The directory doesn't need to be a Git repository.
+In Copilot CLI the shortcut is the same as in Claude Code: `Esc` twice with an empty input box, or the `/undo` or `/rewind` commands. The picker lists your recent prompts with how long ago you sent each one:
+
+![Terminal with GitHub Copilot CLI: tests fail, /rewind runs and the picker lists the session's prompts with the problematic one selected](/images/blog/rewind-checkpoints-tokens/copilot-cli-rewind.en.png)
+
+You pick the point to return to and choose **Conversation only** or **Conversation + files**. Before restoring files, it shows a per-file preview:
+
+![Terminal with GitHub Copilot CLI: Conversation + files selected and the list of files to restore](/images/blog/rewind-checkpoints-tokens/copilot-cli-archivos.en.png)
+
+The directory doesn't need to be a Git repository.
 
 ## What rewind doesn't cover
 
