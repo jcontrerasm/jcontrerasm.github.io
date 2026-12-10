@@ -4,7 +4,7 @@ description: "Why asking an AI agent to revert its changes costs tokens and cont
 pubDate: 2026-12-08
 lang: en
 status: published
-tags: ["AI", "Token optimization", "GitHub Copilot", "Claude Code", "DevSecOps"]
+tags: ["AI", "Optimization", "GitHub Copilot", "Claude Code", "DevSecOps"]
 ---
 
 ![Rewind illustration: a checkpoint timeline that jumps from the error back to the previous checkpoint for zero tokens, versus an "undo" prompt that generates new tokens](/images/blog/rewind-checkpoints-tokens/portada.png)
