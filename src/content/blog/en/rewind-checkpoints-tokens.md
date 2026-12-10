@@ -64,14 +64,26 @@ One more detail: many providers apply **prompt caching** to the conversation pre
 
 ### Claude Code
 
-Claude Code creates a checkpoint with every prompt you send. To go back, run `/rewind` (or its alias `/undo`), or press `Esc` twice with an empty input box. The menu lists your prompts and, once you pick one, offers:
+Claude Code creates a checkpoint with every prompt you send. To go back, run `/rewind` (or its alias `/undo`), or press `Esc` twice with an empty input box. The menu lists your prompts: you pick the point to return to, usually the prompt that introduced the mistake.
+
+![Terminal with Claude Code: tests fail, /rewind runs and the menu lists the session's prompts with the problematic one selected](/images/blog/rewind-checkpoints-tokens/rewind-menu.en.png)
+
+Once you pick the prompt, Claude Code offers these actions:
+
+![Claude Code rewind actions menu with Restore code and conversation selected](/images/blog/rewind-checkpoints-tokens/rewind-opciones.en.png)
 
 - **Restore code and conversation:** returns both code and conversation to that point.
 - **Restore conversation:** goes back to that message but keeps the current code.
 - **Restore code:** reverts the files and keeps the conversation.
 - **Summarize from here / Summarize up to here:** compresses part of the conversation into a summary to free context window space.
 
-For token optimization, the option I use most is **Restore code and conversation**: it removes the failed attempt from the files and the context in one step. The summarize options help when the session is long and you don't want to lose the thread, but you need to reclaim space.
+For token optimization, the option I use most is **Restore code and conversation**: it removes the failed attempt from the files and the context in one step. The original prompt returns to the input box so you can adjust it before resending:
+
+![Terminal with Claude Code after the rewind: the conversation ends at the earlier prompt and the problematic prompt is back in the input box for editing](/images/blog/rewind-checkpoints-tokens/rewind-resultado.en.png)
+
+These images are an illustrative representation of a sample session; the option names are the ones in the official documentation.
+
+The summarize options help when the session is long and you don't want to lose the thread, but you need to reclaim space.
 
 Checkpoints are saved with the session, so you can rewind even after resuming it.
 
