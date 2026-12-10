@@ -1,5 +1,5 @@
 ---
-title: "Rewind instead of \"undo what you did\": checkpoints so you don't pay tokens to go back"
+title: "Rewind instead of \"undo what you did\": checkpoints so you don't pay tokens to undo"
 description: "Why asking an AI agent to revert its changes costs tokens and context, and how checkpoints in Claude Code and GitHub Copilot let you go back without that spend."
 pubDate: 2026-12-08
 lang: en
