@@ -216,17 +216,20 @@ img {
   margin: 0 0.4rem 0.4rem 0;
 }
 
-/* Etiqueta al inicio de un punto de lista en un artículo: va en su propia línea, sobre el texto */
-li > .tag-pill:first-child {
-  display: block;
-  width: fit-content;
-  margin: 0 0 0.35rem;
-  padding: 0.1rem 0.6rem;
-  line-height: 1.5;
+/* Etiqueta al inicio de un punto de lista en un artículo: va sola encima del punto,
+   y el número de la lista queda en la línea del texto */
+li:has(> .tag-pill:first-child) {
+  position: relative;
+  margin-top: 2.9rem;
 }
 
-li:has(> .tag-pill:first-child) + li {
-  margin-top: 0.8rem;
+li > .tag-pill:first-child {
+  position: absolute;
+  top: -1.75rem;
+  left: 0;
+  margin: 0;
+  padding: 0.1rem 0.6rem;
+  line-height: 1.5;
 }
 
 a.tag-pill:hover {
