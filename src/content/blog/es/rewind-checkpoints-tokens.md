@@ -11,7 +11,7 @@ tags: ["IA", "Optimización de tokens", "GitHub Copilot", "Claude Code", "DevSec
 
 Todos lo hemos hecho. El agente propone un cambio, lo aplica en cinco archivos, ejecutamos las pruebas y algo no cuadra. Lo más natural es escribir en el chat: *"Revierte lo que hiciste"*. El agente obedece, lee de nuevo el contexto, abre los archivos, razona qué cambió y genera las ediciones inversas.
 
-Funciona, pero tiene un costo que pocas veces miramos: **deshacer con un prompt es un turno más de trabajo para el modelo, y se cobra como tal**. Cuando lidero la adopción de IA en el SDLC, ese tipo de gasto silencioso es justamente el que termina inflando el costo por cambio entregado sin aportar valor.
+Funciona, pero tiene un costo que pocas veces miramos: **deshacer con un prompt es un turno más de trabajo para el modelo, y se cobra como tal**. Este tipo de gasto silencioso es justamente el que encarece cada cambio que llega a producción, con tokens que no aportan nada al resultado.
 
 La buena noticia es que las herramientas actuales ya traen una alternativa que no consume tokens: el **rewind a un checkpoint**. En este artículo explico la diferencia, cómo usarlo en Claude Code y en GitHub Copilot, y qué límites hay que conocer.
 
