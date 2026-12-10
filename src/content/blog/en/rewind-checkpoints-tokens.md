@@ -107,8 +107,6 @@ You pick the point to return to and choose **Conversation only** or **Conversati
 
 ![Terminal with GitHub Copilot CLI: Conversation + files selected and the list of files to restore](/images/blog/rewind-checkpoints-tokens/copilot-cli-archivos.en.png)
 
-The directory doesn't need to be a Git repository.
-
 ## What rewind doesn't cover
 
 Checkpoints are a safety net for the session, not a replacement for version control. Before relying on them, know their limits:
