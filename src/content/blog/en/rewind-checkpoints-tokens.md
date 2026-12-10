@@ -121,7 +121,7 @@ So the practice I recommend is simple: **commit before giving the agent a big ta
 
 ## How to bring it to your teams
 
-This is not just a productivity trick: it is a practice that affects cost and quality, and as such it can be encouraged and measured. I see it as a four-step cycle: document, enable, measure and reinforce.
+This is not just a productivity trick: it is a practice that affects cost and quality, and as such it can be encouraged and measured. In my experience, adoption works best when it is done in four steps: document, enable, measure and reinforce.
 
 1. <span class="tag-pill">DOCUMENT</span> **Document it in your company's AI usage guidelines.** A short section that explains how checkpoints and rewind work, and what impact they have on token usage.
 2. <span class="tag-pill">ENABLE</span> **Check the baseline configuration.** Confirm that `chat.checkpoints.enabled` and `chat.editRequests` are on in VS Code and that client versions support rewind.
