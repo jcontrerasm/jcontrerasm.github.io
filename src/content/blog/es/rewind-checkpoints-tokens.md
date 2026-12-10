@@ -126,8 +126,7 @@ Desde el rol de arquitecto DevSecOps, esto no es solo un truco de productividad:
 1. **Documentarlo en las guías de uso de IA de tu empresa.** Una regla corta funciona: *"Si el agente se equivocó, no le pidas que lo arregle hacia atrás; haz rewind y mejora el prompt"*.
 2. **Verificar la configuración base.** Confirmar que `chat.checkpoints.enabled` y `chat.editRequests` estén activos en VS Code y que las versiones de los clientes soporten rewind.
 3. **Medir tokens por cambio entregado, no por prompt.** Si la herramienta expone telemetría de consumo, comparar el promedio de tokens por PR antes y después de promover el rewind.
-4. **Observar los prompts de "deshacer".** Una alta proporción de prompts como *"revierte"*, *"deshaz"* o *"vuelve a como estaba"* es una señal de que el equipo no está usando los checkpoints.
-5. **Acompañarlo de higiene de contexto.** Iniciar sesiones nuevas por tarea y resumir las largas reduce el mismo tipo de desperdicio.
+4. **Acompañarlo de higiene de contexto.** Iniciar sesiones nuevas por tarea y resumir las largas reduce el mismo tipo de desperdicio.
 
 ## Conclusiones
 
