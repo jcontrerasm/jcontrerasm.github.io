@@ -123,7 +123,7 @@ So the practice I recommend is simple: **commit before giving the agent a big ta
 
 From a DevSecOps architect's seat, this is not just a productivity trick: it is a practice that affects cost and quality, and as such it can be encouraged and measured.
 
-1. **Add it to the team's AI usage guide.** A short rule works: *"If the agent got it wrong, don't ask it to fix things backwards; rewind and improve the prompt"*.
+1. **Document it in your company's AI usage guidelines.** A short rule works: *"If the agent got it wrong, don't ask it to fix things backwards; rewind and improve the prompt"*.
 2. **Check the baseline configuration.** Confirm that `chat.checkpoints.enabled` and `chat.editRequests` are on in VS Code and that client versions support rewind.
 3. **Measure tokens per delivered change, not per prompt.** If the tool exposes usage telemetry, compare average tokens per PR before and after promoting rewind.
 4. **Watch for "undo" prompts.** A high share of prompts like *"revert"*, *"undo"* or *"put it back"* is a sign the team isn't using checkpoints.
