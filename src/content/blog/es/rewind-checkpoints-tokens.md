@@ -97,8 +97,6 @@ En VS Code los checkpoints están activos por defecto (se controlan con `chat.ch
 
 VS Code restaura los archivos y elimina del historial las solicitudes posteriores. También puedes **editar una solicitud anterior** (`chat.editRequests`): VS Code revierte los cambios de esa solicitud y de las siguientes, y envía la versión corregida al modelo.
 
-Esto es especialmente útil con [Copilot Fusion](/es/blog/copilot-fusion/): en modo agente, si el modelo económico de Cascade ya editó archivos y luego se escala a un modelo más potente, esos cambios no se revierten solos. Restaurar el checkpoint deja el código como estaba antes de la solicitud.
-
 ### GitHub Copilot CLI
 
 En Copilot CLI el atajo es el mismo que en Claude Code: `Esc` dos veces con el cuadro de texto vacío, o los comandos `/undo` o `/rewind`. El selector lista tus prompts recientes con el tiempo que pasó desde cada uno:
