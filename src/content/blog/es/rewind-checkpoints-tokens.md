@@ -64,14 +64,26 @@ Un detalle adicional: muchos proveedores aplican **caché de prompts** sobre el 
 
 ### Claude Code
 
-Claude Code crea un checkpoint con cada prompt que envías. Para volver atrás, ejecuta `/rewind` (o su alias `/undo`), o presiona `Esc` dos veces con el cuadro de texto vacío. El menú lista tus prompts y, al elegir uno, ofrece:
+Claude Code crea un checkpoint con cada prompt que envías. Para volver atrás, ejecuta `/rewind` (o su alias `/undo`), o presiona `Esc` dos veces con el cuadro de texto vacío. El menú lista tus prompts: eliges el punto al que quieres volver, normalmente el prompt que introdujo el error.
+
+![Terminal con Claude Code: las pruebas fallan, se ejecuta /rewind y el menú lista los prompts de la sesión con el prompt problemático seleccionado](/images/blog/rewind-checkpoints-tokens/rewind-menu.es.png)
+
+Al elegir el prompt, Claude Code ofrece estas acciones:
+
+![Menú de acciones del rewind en Claude Code con la opción Restore code and conversation seleccionada](/images/blog/rewind-checkpoints-tokens/rewind-opciones.es.png)
 
 - **Restore code and conversation:** devuelve el código y la conversación a ese punto.
 - **Restore conversation:** vuelve a ese mensaje pero mantiene el código actual.
 - **Restore code:** revierte los archivos y mantiene la conversación.
 - **Summarize from here / Summarize up to here:** comprime parte de la conversación en un resumen para liberar ventana de contexto.
 
-Para optimizar tokens, la opción que más uso es **Restore code and conversation**: elimina el intento fallido de los archivos y del contexto en un solo paso. Las opciones de resumen son útiles cuando la sesión es larga y no quieres perder el hilo, pero necesitas recuperar espacio.
+Para optimizar tokens, la opción que más uso es **Restore code and conversation**: elimina el intento fallido de los archivos y del contexto en un solo paso. El prompt original vuelve al cuadro de texto para que lo ajustes antes de reenviarlo:
+
+![Terminal con Claude Code después del rewind: la conversación termina en el prompt anterior y el prompt problemático vuelve al cuadro de texto para editarlo](/images/blog/rewind-checkpoints-tokens/rewind-resultado.es.png)
+
+Las imágenes son una representación ilustrativa de una sesión de ejemplo; los nombres de las opciones son los de la documentación oficial.
+
+Las opciones de resumen son útiles cuando la sesión es larga y no quieres perder el hilo, pero necesitas recuperar espacio.
 
 Los checkpoints se guardan con la sesión, así que puedes hacer rewind incluso después de retomarla.
 
