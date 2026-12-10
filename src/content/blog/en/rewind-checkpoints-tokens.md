@@ -126,7 +126,7 @@ From a DevSecOps architect's seat, this is not just a productivity trick: it is 
 1. **Document it in your company's AI usage guidelines.** A short section that explains how checkpoints and rewind work, and what impact they have on token usage.
 2. **Check the baseline configuration.** Confirm that `chat.checkpoints.enabled` and `chat.editRequests` are on in VS Code and that client versions support rewind.
 3. **Measure tokens per delivered change, not per prompt.** If the tool exposes usage telemetry, compare average tokens per PR before and after promoting rewind.
-4. **Pair it with context hygiene.** Starting a new session per task and summarizing long ones cuts the same kind of waste.
+4. **Complement it with good context habits.** One session per task and summarizing long ones avoids carrying history that no longer adds value.
 
 ## Conclusions
 
